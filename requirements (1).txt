@@ -1,5 +1,0 @@
-streamlit>=1.40
-pandas
-openpyxl
-groq
-python-dotenv
